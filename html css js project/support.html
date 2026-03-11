@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — QuickLaw Docs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">⚖️ QuickLaw Docs</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="templates.html">Templates</a></li>
+                <li><a href="editor.html">Editor</a></li>
+                <li><a href="support.html" class="active">Support</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <span style="color:var(--gold); font-size:0.7rem; text-transform:uppercase; letter-spacing:2px;">Support Centre</span>
+            <h1>Help & Assistance</h1>
+            <p>Have a question or require assistance? Submit your inquiry below or browse our frequently asked questions.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="contact-container">
+            <div>
+                <h2 style="font-size:1.3rem; margin-bottom:1.5rem;">Legal Inquiry Form</h2>
+                <p style="font-size:0.85rem; color:var(--gray); margin-bottom:2rem;">Our team typically responds within one business day.</p>
+                
+                <form class="form-box" style="margin:0;" onsubmit="event.preventDefault(); alert('Inquiry Submitted!'); this.reset();">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Inquiry Type</label>
+                        <select>
+                            <option>Document Customisation</option>
+                            <option>Template Request</option>
+                            <option>Technical Issue</option>
+                            <option>Legal Guidance</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message *</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold">Submit Inquiry →</button>
+                </form>
+            </div>
+
+            <div>
+                <h2 style="font-size:1.3rem; margin-bottom:1.5rem;">Frequently Asked Questions</h2>
+                
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-question">Is this legally binding? <span>+</span></div>
+                    <div class="faq-answer">Documents are for educational purposes. Consult a lawyer for legal advice.</div>
+                </div>
+                
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-question">Can I save drafts? <span>+</span></div>
+                    <div class="faq-answer">Data is stored in your browser. Download once completed.</div>
+                </div>
+                
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-question">Is it free? <span>+</span></div>
+                    <div class="faq-answer">Yes! Free for educational use.</div>
+                </div>
+
+                <h2 style="font-size:1.3rem; margin:3rem 0 1.5rem;">Contact Information</h2>
+                <div class="contact-detail">
+                    <h3>Address</h3>
+                    <p>ITM Skills University, Vadodara, Gujarat — 391510</p>
+                </div>
+                <div class="contact-detail">
+                    <h3>Email</h3>
+                    <p>support@quicklawdocs.in</p>
+                </div>
+                <div class="contact-detail">
+                    <h3>Phone</h3>
+                    <p>+91 98765 43210</p>
+                </div>
+                <div class="contact-detail">
+                    <h3>Hours</h3>
+                    <p>Monday – Saturday, 9:00 AM – 6:00 PM IST</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 QuickLaw Docs. ITM Skills University Project.</p>
+    </footer>
+
+    <button class="chatbot-toggler">💬</button>
+    <div class="chatbot-window">
+        <div class="chat-header">Assistant</div>
+        <div class="chat-body"></div>
+        <div class="chat-input"><input type="text" placeholder="Ask..."><button>➤</button></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor — QuickLaw Docs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">⚖️ QuickLaw Docs</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="templates.html">Templates</a></li>
+                <li><a href="editor.html" class="active">Editor</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <span style="color:var(--gold); font-size:0.7rem; text-transform:uppercase; letter-spacing:2px;">Clause Customisation</span>
+            <h1>Document Editor</h1>
+            <p>Fill in the fields below. All fields marked with an asterisk (*) are required.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <form class="form-box" onsubmit="event.preventDefault(); generatePreview();">
+            
+            <!-- Section 1: Parties -->
+            <div class="form-section">
+                <h2>1. Party Information</h2>
+                <div class="form-group">
+                    <label>Party A (Provider/Employer/Landlord) *</label>
+                    <input type="text" id="party1Name" required placeholder="e.g. JP Morgan">
+                </div>
+                <div class="form-group">
+                    <label>Address *</label>
+                    <textarea id="party1Address" required rows="2"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Party B (Client/Employee/Tenant) *</label>
+                    <input type="text" id="party2Name" required placeholder="e.g. Tech Solutions Ltd">
+                </div>
+                <div class="form-group">
+                    <label>Address *</label>
+                    <textarea id="party2Address" required rows="2"></textarea>
+                </div>
+            </div>
+
+            <!-- Section 2: Core Details -->
+            <div class="form-section">
+                <h2>2. Agreement Specifics</h2>
+                <div class="form-group">
+                    <label>Select Template Type *</label>
+                    <select id="agreementType" required>
+                        <option value="">Choose a document...</option>
+                        <!-- Options from Screenshot -->
+                        <option value="Non-Disclosure Agreement">Non-Disclosure Agreement</option>
+                        <option value="Partnership Deed">Partnership Deed</option>
+                        <option value="Service Agreement">Service Agreement</option>
+                        <option value="Residential Lease">Residential Lease</option>
+                        <option value="Commercial Lease">Commercial Lease</option>
+                        <option value="Employment Contract">Employment Contract</option>
+                        <option value="Offer Letter">Offer Letter</option>
+                        <option value="Freelance Contract">Freelance Contract</option>
+                        <option value="IP Assignment">IP Assignment</option>
+                        <!-- Brainstormed Additions -->
+                        <option value="Consulting Agreement">Consulting Agreement</option>
+                        <option value="Loan Agreement">Loan Agreement</option>
+                        <option value="Sales Contract">Sales Contract</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Effective Date *</label>
+                    <input type="date" id="effectiveDate" required>
+                </div>
+                <div class="form-group">
+                    <label>Duration / Term *</label>
+                    <select id="duration" required>
+                        <option value="1 Year">1 Year</option>
+                        <option value="2 Years">2 Years</option>
+                        <option value="3 Years">3 Years</option>
+                        <option value="5 Years">5 Years</option>
+                        <option value="Indefinite">Indefinite / Until Terminated</option>
+                        <option value="Project Basis">Project Basis</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Governing Jurisdiction *</label>
+                    <input type="text" id="jurisdiction" required placeholder="e.g. State of California, USA">
+                </div>
+            </div>
+
+            <!-- Section 3: Advanced Clauses (New Fields) -->
+            <div class="form-section">
+                <h2>3. Financial & Legal Terms</h2>
+                <div class="form-group">
+                    <label>Notice Period for Termination</label>
+                    <select id="noticePeriod">
+                        <option value="30 days">30 Days</option>
+                        <option value="60 days">60 Days</option>
+                        <option value="90 days">90 Days</option>
+                        <option value="Immediate">Immediate</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Dispute Resolution Method</label>
+                    <select id="disputeResolution">
+                        <option value="Arbitration">Binding Arbitration</option>
+                        <option value="Court Litigation">Court Litigation</option>
+                        <option value="Mediation">Mediation</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Late Payment Penalty (If applicable)</label>
+                    <input type="text" id="lateFee" placeholder="e.g. 2% per month or $50 flat fee">
+                </div>
+                <div class="form-group">
+                    <label>Specific Purpose / Scope of Work</label>
+                    <textarea id="purpose" rows="3" placeholder="Briefly describe the business relationship or project scope."></textarea>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width:100%">Generate Preview →</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 QuickLaw Docs. ITM Skills University Project.</p>
+    </footer>
+
+    <button class="chatbot-toggler">💬</button>
+    <div class="chatbot-window">
+        <div class="chat-header">Assistant</div>
+        <div class="chat-body"></div>
+        <div class="chat-input"><input type="text" placeholder="Ask..."><button>➤</button></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

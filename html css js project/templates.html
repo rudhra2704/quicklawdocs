@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Templates — QuickLaw Docs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">⚖️ QuickLaw Docs</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="templates.html" class="active">Templates</a></li>
+                <li><a href="editor.html">Editor</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <span style="color:var(--gold); font-size:0.7rem; text-transform:uppercase; letter-spacing:2px;">Template Library</span>
+            <h1>Agreement Templates</h1>
+            <p>Select a template to begin customising. All templates follow standard legal drafting conventions.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="template-grid" id="tmplGrid"></div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 QuickLaw Docs. ITM Skills University Project.</p>
+    </footer>
+
+    <button class="chatbot-toggler">💬</button>
+    <div class="chatbot-window">
+        <div class="chat-header">Assistant</div>
+        <div class="chat-body"></div>
+        <div class="chat-input"><input type="text" placeholder="Ask..."><button>➤</button></div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        const templates = [
+            { cat:'business', name:'Non-Disclosure Agreement', desc:'Protect sensitive business information.', pages:4 },
+            { cat:'business', name:'Partnership Deed', desc:'Define roles and profit-sharing.', pages:6 },
+            { cat:'business', name:'Service Agreement', desc:'Set clear terms for service delivery.', pages:5 },
+            { cat:'rental', name:'Residential Lease', desc:'Standard lease for renting property.', pages:5 },
+            { cat:'rental', name:'Commercial Lease', desc:'Lease for office or commercial premises.', pages:6 },
+            { cat:'employment', name:'Employment Contract', desc:'Comprehensive employment terms.', pages:7 },
+            { cat:'employment', name:'Offer Letter', desc:'Formal written offer of employment.', pages:2 },
+            { cat:'ip', name:'Freelance Contract', desc:'Define project scope and rights.', pages:4 },
+            { cat:'ip', name:'IP Assignment', desc:'Transfer intellectual property rights.', pages:3 }
+        ];
+
+        function render(cat = 'all') {
+            const grid = document.getElementById('tmplGrid');
+            const list = cat === 'all' ? templates : templates.filter(t => t.cat === cat);
+            grid.innerHTML = list.map(t => `
+                <div class="card" onclick="window.location.href='editor.html'">
+                    <h3>${t.name}</h3>
+                    <p>${t.desc}</p>
+                    <small style="color:var(--gold); font-size:0.7rem;">${t.pages} Pages</small>
+                </div>
+            `).join('');
+        }
+        render();
+    </script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview — QuickLaw Docs</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .clause p { margin-bottom: 1rem; }
+        .sub-clause { margin-left: 1.5rem; margin-bottom: 0.5rem; font-size: 0.86rem; }
+        .section-break { margin: 2rem 0; padding-top: 1rem; border-top: 1px dashed var(--mist); }
+    </style>
+</head>
+<body>
+    <nav class="navbar no-print">
+        <div class="container">
+            <div class="logo">⚖️ QuickLaw Docs</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="templates.html">Templates</a></li>
+                <li><a href="editor.html">Editor</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="action-bar no-print">
+        <div>
+            <strong id="previewTitleDisplay">Non-Disclosure Agreement</strong>
+            <p style="font-size:0.75rem; color:var(--gray);">Formatted document — ready for review and signature</p>
+        </div>
+        <div>
+            <button class="btn btn-outline" onclick="window.location.href='editor.html'" style="margin-right:10px;">Edit Document</button>
+            <button class="btn" onclick="downloadDoc()">Download PDF</button>
+        </div>
+    </div>
+
+    <div class="doc-wrapper">
+        <article class="doc-paper">
+            
+            <!-- Letterhead -->
+            <div class="letterhead">
+                <div class="lh-brand">QuickLaw Docs<span>Legal Document Services</span></div>
+                <div class="lh-meta">
+                    <strong>Document Type:</strong> <span id="docType">Agreement</span><br>
+                    <strong>Reference No.:</strong> QLD-2026-<span id="refNum"></span><br>
+                    <strong>Generated:</strong> <span id="genDate"></span>
+                </div>
+            </div>
+
+            <!-- Title -->
+            <div class="doc-title">
+                <h1 id="previewTitle">AGREEMENT</h1>
+                <div class="title-line"></div>
+                <p style="font-size:0.85rem; color:var(--gray); margin-top:1rem;">This Agreement is entered into as of <strong id="previewDate">___________</strong></p>
+            </div>
+
+            <!-- Parties -->
+            <div class="parties-block">
+                <div>
+                    <div class="party-role">Party A (Disclosing Party)</div>
+                    <div class="party-name" id="previewParty1">_____________</div>
+                    <div style="font-size:0.75rem; color:var(--gray); margin-top:5px;" id="previewAddr1"></div>
+                </div>
+                <div>
+                    <div class="party-role">Party B (Receiving Party)</div>
+                    <div class="party-name" id="previewParty2">_____________</div>
+                    <div style="font-size:0.75rem; color:var(--gray); margin-top:5px;" id="previewAddr2"></div>
+                </div>
+            </div>
+
+            <!-- COMPREHENSIVE LEGAL CLAUSES -->
+            <div class="clause">
+                <h3><span class="clause-num">1.</span> Background & Purpose</h3>
+                <p>WHEREAS, the parties wish to explore a potential business relationship and, in connection therewith, may disclose to each other certain confidential and proprietary information <strong id="previewPurpose">for the purposes of evaluation</strong>; and</p>
+                <p>WHEREAS, the Disclosing Party possesses certain proprietary information that it desires to protect from unauthorized disclosure; and</p>
+                <p>NOW, THEREFORE, in consideration of the mutual covenants and agreements contained herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties agree as follows:</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">2.</span> Definition of Confidential Information</h3>
+                <p>For purposes of this Agreement, "Confidential Information" shall mean any and all data, information, know-how, trade secrets, business plans, financial projections, technical specifications, customer lists, pricing information, marketing strategies, product designs, software code, algorithms, processes, procedures, formulas, research, development work, inventions, discoveries, improvements, and other proprietary information disclosed by the Disclosing Party to the Receiving Party, whether in written, oral, electronic, visual, or any other form or medium, and whether or not marked, designated, or otherwise identified as "confidential."</p>
+                <p class="sub-clause">(a) Confidential Information includes, but is not limited to, information disclosed through meetings, presentations, demonstrations, site visits, or any other form of communication between the parties.</p>
+                <p class="sub-clause">(b) Confidential Information does not include information that: (i) is or becomes publicly available through no fault of the Receiving Party; (ii) was rightfully known to the Receiving Party prior to disclosure; (iii) is independently developed by the Receiving Party without reference to or use of the Confidential Information; or (iv) is rightfully received by the Receiving Party from a third party without breach of any confidentiality obligation.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">3.</span> Obligations of the Receiving Party</h3>
+                <p>The Receiving Party hereby agrees and covenants as follows:</p>
+                <p class="sub-clause">(a) To hold all Confidential Information in strict confidence and to take all reasonable precautions to protect such Confidential Information (including, without limitation, all precautions the Receiving Party employs with respect to its own confidential materials);</p>
+                <p class="sub-clause">(b) Not to disclose any Confidential Information to any third party without the prior written consent of the Disclosing Party, except to those employees, contractors, or advisors who have a legitimate need to know such information for the Purpose stated herein and who are bound by confidentiality obligations no less restrictive than those contained in this Agreement;</p>
+                <p class="sub-clause">(c) To use the Confidential Information <strong id="previewPermitted">solely for the Purpose stated herein</strong> and for no other purpose whatsoever;</p>
+                <p class="sub-clause">(d) To promptly notify the Disclosing Party upon becoming aware of any unauthorized disclosure, use, or reproduction of the Confidential Information;</p>
+                <p class="sub-clause">(e) Not to reverse engineer, decompile, or disassemble any software, prototypes, or other tangible objects provided by the Disclosing Party that embody or contain Confidential Information.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">4.</span> Term & Duration</h3>
+                <p>This Agreement shall come into force on the Effective Date and shall continue for a period of <strong id="previewDuration">___</strong> from such date, unless earlier terminated by mutual written agreement of the parties or as otherwise provided herein.</p>
+                <p class="sub-clause">(a) The obligations of confidentiality with respect to any particular item of Confidential Information shall survive for a period of <strong id="previewDuration">___</strong> from the date of disclosure of such item.</p>
+                <p class="sub-clause">(b) Trade secrets, as defined under applicable law, shall remain confidential indefinitely so long as such information qualifies as a trade secret under applicable law.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">5.</span> Return or Destruction of Information</h3>
+                <p>Upon written request by the Disclosing Party or upon termination or expiration of this Agreement, the Receiving Party shall promptly:</p>
+                <p class="sub-clause">(a) Return to the Disclosing Party all documents, materials, and other tangible items containing or representing Confidential Information; or</p>
+                <p class="sub-clause">(b) Destroy all such documents, materials, and items and provide written certification of such destruction signed by an authorized officer of the Receiving Party;</p>
+                <p class="sub-clause">(c) Permanently erase or delete all electronic copies of Confidential Information from all computer systems, storage devices, and backup media;</p>
+                <p class="sub-clause">(d) Not retain any copies, excerpts, or summaries of the Confidential Information, except as required by applicable law or regulatory requirements.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">6.</span> Remedies</h3>
+                <p>The parties acknowledge and agree that:</p>
+                <p class="sub-clause">(a) Any breach or threatened breach of this Agreement may cause irreparable harm to the Disclosing Party for which monetary damages would be inadequate or insufficient;</p>
+                <p class="sub-clause">(b) The Disclosing Party shall be entitled to seek equitable relief, including injunction and specific performance, in addition to all other remedies available at law or in equity;</p>
+                <p class="sub-clause">(c) The Receiving Party shall not oppose the granting of injunctive relief on the basis that the Disclosing Party has an adequate remedy at law or that any award of damages would be sufficient;</p>
+                <p class="sub-clause">(d) Nothing herein shall limit the Disclosing Party's right to pursue monetary damages for any actual losses suffered as a result of breach of this Agreement.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">7.</span> Financial Terms & Payment</h3>
+                <p>In consideration for the disclosure of Confidential Information and the rights granted hereunder:</p>
+                <p class="sub-clause">(a) Each party shall bear its own costs and expenses incurred in connection with the evaluation of the potential business relationship;</p>
+                <p class="sub-clause">(b) No payment or compensation is due from either party to the other solely by virtue of this Agreement or the disclosure of Confidential Information;</p>
+                <p class="sub-clause">(c) If applicable, payment terms shall be as follows: <strong id="previewLateFee">Net 30 days upon invoice receipt</strong>;</p>
+                <p class="sub-clause">(d) Late payments shall accrue interest at the rate of 1.5% per month or the maximum rate permitted by law, whichever is less.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">8.</span> Termination</h3>
+                <p>This Agreement may be terminated:</p>
+                <p class="sub-clause">(a) By mutual written consent of both parties at any time;</p>
+                <p class="sub-clause">(b) By either party upon <strong id="previewNotice">30 days</strong> written notice to the other party;</p>
+                <p class="sub-clause">(c) Immediately by the Disclosing Party if the Receiving Party breaches any material term of this Agreement;</p>
+                <p class="sub-clause">(d) Upon completion of the Purpose stated herein, unless otherwise extended by mutual written agreement.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">9.</span> Governing Law & Jurisdiction</h3>
+                <p>This Agreement shall be governed by and construed in accordance with the laws of <strong id="previewJurisdiction">_______________</strong>, without regard to its conflict of law principles.</p>
+                <p class="sub-clause">(a) The parties irrevocably submit to the exclusive jurisdiction of the courts located in said jurisdiction for resolution of any disputes arising out of or in connection with this Agreement.</p>
+                <p class="sub-clause">(b) Any dispute shall be resolved through <strong id="previewDispute">Binding Arbitration</strong> in accordance with the rules of the American Arbitration Association.</p>
+                <p class="sub-clause">(c) The prevailing party in any action to enforce this Agreement shall be entitled to recover reasonable attorneys' fees and costs.</p>
+            </div>
+
+            <div class="clause">
+                <h3><span class="clause-num">10.</span> General Provisions</h3>
+                <p class="sub-clause"><strong>10.1 Entire Agreement:</strong> This Agreement constitutes the entire agreement between the parties with respect to its subject matter and supersedes all prior agreements, understandings, negotiations, and discussions, whether oral or written.</p>
+                <p class="sub-clause"><strong>10.2 Amendments:</strong> No amendment, modification, or waiver of any provision of this Agreement shall be valid unless made in writing and signed by both parties.</p>
+                <p class="sub-clause"><strong>10.3 Severability:</strong> If any provision of this Agreement is held invalid, illegal, or unenforceable, the remaining provisions shall continue in full force and effect, and the invalid provision shall be modified to reflect the original intent of the parties to the maximum extent permitted by law.</p>
+                <p class="sub-clause"><strong>10.4 Waiver:</strong> No failure or delay by either party in exercising any right under this Agreement shall constitute a waiver of that right. No single or partial exercise of any right shall preclude further exercise of that or any other right.</p>
+                <p class="sub-clause"><strong>10.5 Assignment:</strong> Neither party may assign or transfer any rights or obligations under this Agreement without the prior written consent of the other party, except in connection with a merger, acquisition, or sale of substantially all assets.</p>
+                <p class="sub-clause"><strong>10.6 Notices:</strong> All notices required or permitted under this Agreement shall be in writing and delivered by personal delivery, registered mail, or recognized overnight courier service to the addresses set forth above.</p>
+                <p class="sub-clause"><strong>10.7 Counterparts:</strong> This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same instrument.</p>
+                <p class="sub-clause"><strong>10.8 Force Majeure:</strong> Neither party shall be liable for any failure or delay in performing its obligations under this Agreement due to causes beyond its reasonable control, including acts of God, natural disasters, war, terrorism, civil unrest, or government actions.</p>
+                <p class="sub-clause"><strong>10.9 Survival:</strong> The provisions of Sections 2, 3, 5, 6, 9, and 10 shall survive any termination or expiration of this Agreement.</p>
+                <p class="sub-clause"><strong>10.10 Construction:</strong> Headings and captions are for convenience only and shall not affect the interpretation of this Agreement. References to statutes include all amendments and successor provisions.</p>
+            </div>
+
+            <div class="section-break"></div>
+
+            <!-- Signatures -->
+            <div class="sig-grid">
+                <div class="sig-box">
+                    <div class="role">Party A (Disclosing Party)</div>
+                    <div class="party-name" id="sig1">_____________</div>
+                    <div class="sig-line">Authorised Signature</div>
+                    <div class="sig-line">Name & Designation</div>
+                    <div class="sig-line">Date</div>
+                </div>
+                <div class="sig-box">
+                    <div class="role">Party B (Receiving Party)</div>
+                    <div class="party-name" id="sig2">_____________</div>
+                    <div class="sig-line">Authorised Signature</div>
+                    <div class="sig-line">Name & Designation</div>
+                    <div class="sig-line">Date</div>
+                </div>
+            </div>
+
+            <div class="disclaimer">
+                <strong>Disclaimer:</strong> This document has been generated by QuickLaw Docs for educational and reference purposes only. It does not constitute legal advice, create an attorney-client relationship, or substitute for consultation with a qualified legal professional. Laws vary by jurisdiction. Always consult a licensed attorney before executing any legally binding agreement. QuickLaw Docs makes no representations or warranties regarding the accuracy, completeness, or legal sufficiency of this document.
+            </div>
+
+        </article>
+    </div>
+
+    <footer class="footer no-print">
+        <p>&copy; 2026 QuickLaw Docs. ITM Skills University Project.</p>
+    </footer>
+
+    <button class="chatbot-toggler no-print">💬</button>
+    <div class="chatbot-window no-print">
+        <div class="chat-header">Assistant</div>
+        <div class="chat-body"></div>
+        <div class="chat-input"><input type="text" placeholder="Ask..."><button>➤</button></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
